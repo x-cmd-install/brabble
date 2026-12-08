@@ -48,12 +48,12 @@ Total: **3,892** lines of code across **51** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-07 | 1 | 3 | 0 | 0 | 0 | 4 |
-| last60d | 2026-10-08 | 3 | 8 | 0 | 0 | 0 | 8 |
-| 90d | 2026-09-08 | 5 | 11 | 0 | 0 | 0 | 8 |
-| last180d | 2026-06-10 | 6 | 20 | 0 | 0 | 0 | 26 |
-| 360d | 2025-12-12 | 7 | 21 | 0 | 0 | 0 | 39 |
-| last720d | 2024-12-17 | 7 | 21 | 0 | 0 | 0 | 132 |
+| 30d | 2026-11-08 | 1 | 3 | 0 | 0 | 0 | 4 |
+| last60d | 2026-10-09 | 3 | 8 | 0 | 0 | 0 | 8 |
+| 90d | 2026-09-09 | 5 | 11 | 0 | 0 | 0 | 8 |
+| last180d | 2026-06-11 | 6 | 20 | 0 | 0 | 0 | 26 |
+| 360d | 2025-12-13 | 7 | 21 | 0 | 0 | 0 | 39 |
+| last720d | 2024-12-18 | 7 | 21 | 0 | 0 | 0 | 132 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for brabble lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261207.yml` · 2026-12-07T09:23:14Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:31:35Z._
