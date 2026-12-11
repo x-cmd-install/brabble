@@ -42,18 +42,18 @@ Total: **3,892** lines of code across **51** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 7 · **Merged PRs**: 21 · **Open PRs**: 2 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 132
+- **Releases**: 7 · **Merged PRs**: 21 · **Open PRs**: 3 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 132
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 1 | 3 | 2 | 0 | 0 | 4 |
-| last60d | 2026-10-11 | 3 | 8 | 2 | 0 | 0 | 8 |
-| 90d | 2026-09-11 | 5 | 11 | 2 | 0 | 0 | 8 |
-| last180d | 2026-06-13 | 5 | 20 | 2 | 0 | 0 | 26 |
-| 360d | 2025-12-15 | 7 | 21 | 2 | 0 | 0 | 39 |
-| last720d | 2024-12-20 | 7 | 21 | 2 | 0 | 0 | 132 |
+| 30d | 2026-11-11 | 1 | 3 | 3 | 0 | 0 | 4 |
+| last60d | 2026-10-12 | 3 | 8 | 3 | 0 | 0 | 8 |
+| 90d | 2026-09-12 | 5 | 9 | 3 | 0 | 0 | 8 |
+| last180d | 2026-06-14 | 5 | 20 | 3 | 0 | 0 | 26 |
+| 360d | 2025-12-16 | 7 | 21 | 3 | 0 | 0 | 39 |
+| last720d | 2024-12-21 | 7 | 21 | 3 | 0 | 0 | 132 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for brabble lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T17:04:29Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T17:14:13Z._
