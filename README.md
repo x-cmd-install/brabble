@@ -14,11 +14,11 @@ x install brabble
 
 ## Code insight
 
-Total: **3,892** lines of code across **51** files in the top 5 languages.
+Total: **4,105** lines of code across **53** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 3,842 | 103 | 403 | 47 |
+| Go | 4,055 | 106 | 417 | 49 |
 | Makefile | 22 | 1 | 6 | 1 |
 | Json | 15 | 0 | 0 | 1 |
 | Sh | 7 | 1 | 1 | 1 |
@@ -33,7 +33,7 @@ Total: **3,892** lines of code across **51** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.1.6` (2026-11-16)
-- **Last commit**: 2026-11-16
+- **Last commit**: 2026-12-12
 - **Assets in release**: 2
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **3,892** lines of code across **51** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 7 · **Merged PRs**: 21 · **Open PRs**: 3 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 132
+- **Releases**: 7 · **Merged PRs**: 22 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 133
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 1 | 3 | 3 | 0 | 0 | 4 |
-| last60d | 2026-10-12 | 3 | 8 | 3 | 0 | 0 | 8 |
-| 90d | 2026-09-12 | 5 | 9 | 3 | 0 | 0 | 8 |
-| last180d | 2026-06-14 | 5 | 20 | 3 | 0 | 0 | 26 |
-| 360d | 2025-12-16 | 7 | 21 | 3 | 0 | 0 | 39 |
-| last720d | 2024-12-21 | 7 | 21 | 3 | 0 | 0 | 132 |
+| 30d | 2026-11-12 | 1 | 4 | 0 | 0 | 0 | 5 |
+| last60d | 2026-10-13 | 3 | 9 | 0 | 0 | 0 | 9 |
+| 90d | 2026-09-13 | 5 | 10 | 0 | 0 | 0 | 9 |
+| last180d | 2026-06-15 | 5 | 21 | 0 | 0 | 0 | 27 |
+| 360d | 2025-12-17 | 7 | 22 | 0 | 0 | 0 | 40 |
+| last720d | 2024-12-22 | 7 | 22 | 0 | 0 | 0 | 133 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for brabble lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T17:14:13Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T16:41:24Z._
