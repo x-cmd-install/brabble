@@ -14,11 +14,11 @@ x install brabble
 
 ## Code insight
 
-Total: **4,105** lines of code across **53** files in the top 5 languages.
+Total: **3,809** lines of code across **49** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 4,055 | 106 | 417 | 49 |
+| Go | 3,759 | 86 | 382 | 45 |
 | Makefile | 22 | 1 | 6 | 1 |
 | Json | 15 | 0 | 0 | 1 |
 | Sh | 7 | 1 | 1 | 1 |
@@ -32,8 +32,8 @@ Total: **4,105** lines of code across **53** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.1.6` (2026-11-16)
-- **Last commit**: 2026-12-12
+- **Latest**: `v0.1.7` (2026-12-21)
+- **Last commit**: 2026-12-21
 - **Assets in release**: 2
 
 ## Popularity
@@ -42,25 +42,25 @@ Total: **4,105** lines of code across **53** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 7 · **Merged PRs**: 22 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 133
+- **Releases**: 8 · **Merged PRs**: 25 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 136
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 1 | 0 | 0 | 0 | 1 |
-| last60d | 2026-10-22 | 2 | 6 | 0 | 0 | 0 | 5 |
-| 90d | 2026-09-22 | 3 | 9 | 0 | 0 | 0 | 9 |
-| last180d | 2026-06-24 | 5 | 21 | 0 | 0 | 0 | 26 |
-| 360d | 2025-12-26 | 6 | 22 | 0 | 0 | 0 | 37 |
-| last720d | 2024-12-31 | 7 | 22 | 0 | 0 | 0 | 133 |
+| 30d | 2026-11-22 | 1 | 4 | 0 | 0 | 0 | 4 |
+| last60d | 2026-10-23 | 3 | 9 | 0 | 0 | 0 | 8 |
+| 90d | 2026-09-23 | 4 | 12 | 0 | 0 | 0 | 12 |
+| last180d | 2026-06-25 | 6 | 24 | 0 | 0 | 0 | 29 |
+| 360d | 2025-12-27 | 7 | 25 | 0 | 0 | 0 | 40 |
+| last720d | 2025-01-01 | 8 | 25 | 0 | 0 | 0 | 136 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [brabble_0.1.6_darwin_arm64.tar.gz](https://github.com/steipete/brabble/releases/download/v0.1.6/brabble_0.1.6_darwin_arm64.tar.gz) | 5.3 MiB | `native/darwin/arm64` |
-| [checksums.txt](https://github.com/steipete/brabble/releases/download/v0.1.6/checksums.txt) | 100 B | `other` |
+| [brabble_0.1.7_darwin_arm64.tar.gz](https://github.com/steipete/brabble/releases/download/v0.1.7/brabble_0.1.7_darwin_arm64.tar.gz) | 6.1 MiB | `native/darwin/arm64` |
+| [checksums.txt](https://github.com/steipete/brabble/releases/download/v0.1.7/checksums.txt) | 100 B | `other` |
 
 ## Improve this data
 
@@ -71,4 +71,4 @@ Install metadata for brabble lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:45:49Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:58:24Z._
