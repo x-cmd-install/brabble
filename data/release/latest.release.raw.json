@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/steipete/brabble/releases/491602616",
-  "assets_url": "https://api.github.com/repos/steipete/brabble/releases/491602616/assets",
-  "upload_url": "https://uploads.github.com/repos/steipete/brabble/releases/491602616/assets{?name,label}",
-  "html_url": "https://github.com/steipete/brabble/releases/tag/v0.1.7",
-  "id": 491602616,
+  "url": "https://api.github.com/repos/steipete/brabble/releases/493620365",
+  "assets_url": "https://api.github.com/repos/steipete/brabble/releases/493620365/assets",
+  "upload_url": "https://uploads.github.com/repos/steipete/brabble/releases/493620365/assets{?name,label}",
+  "html_url": "https://github.com/steipete/brabble/releases/tag/v0.1.8",
+  "id": 493620365,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,22 +25,22 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOQh385c4dTUK4",
-  "tag_name": "v0.1.7",
+  "node_id": "RE_kwDOQh385c4dbAyN",
+  "tag_name": "v0.1.8",
   "target_commitish": "main",
-  "name": "v0.1.7",
+  "name": "v0.1.8",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-21T17:40:32Z",
-  "updated_at": "2026-12-21T17:43:30Z",
-  "published_at": "2026-12-21T17:43:30Z",
+  "created_at": "2026-12-22T22:11:10Z",
+  "updated_at": "2026-12-22T22:19:33Z",
+  "published_at": "2026-12-22T22:19:33Z",
   "assets": [
     {
-      "url": "https://api.github.com/repos/steipete/brabble/releases/assets/917100203",
-      "id": 917100203,
-      "node_id": "RA_kwDOQh385c42qdar",
-      "name": "brabble_0.1.7_darwin_arm64.tar.gz",
+      "url": "https://api.github.com/repos/steipete/brabble/releases/assets/924247916",
+      "id": 924247916,
+      "node_id": "RA_kwDOQh385c43Fuds",
+      "name": "brabble_0.1.8_darwin_arm64.tar.gz",
       "label": "",
       "uploader": {
         "login": "github-actions[bot]",
@@ -65,17 +65,17 @@
       },
       "content_type": "application/gzip",
       "state": "uploaded",
-      "size": 6353129,
-      "digest": "sha256:d8f482e1fe74ddd14081548d729fcf5f0e9bccab88bf7dc25ec80efcdbdd275d",
+      "size": 6356091,
+      "digest": "sha256:4634a30ca4be521f8ef63e8bc77dad132e218623c4c10f2e81310745c5874d88",
       "download_count": 2,
-      "created_at": "2026-12-21T17:43:28Z",
-      "updated_at": "2026-12-21T17:43:29Z",
-      "browser_download_url": "https://github.com/steipete/brabble/releases/download/v0.1.7/brabble_0.1.7_darwin_arm64.tar.gz"
+      "created_at": "2026-12-22T22:19:32Z",
+      "updated_at": "2026-12-22T22:19:33Z",
+      "browser_download_url": "https://github.com/steipete/brabble/releases/download/v0.1.8/brabble_0.1.8_darwin_arm64.tar.gz"
     },
     {
-      "url": "https://api.github.com/repos/steipete/brabble/releases/assets/917100199",
-      "id": 917100199,
-      "node_id": "RA_kwDOQh385c42qdan",
+      "url": "https://api.github.com/repos/steipete/brabble/releases/assets/924247920",
+      "id": 924247920,
+      "node_id": "RA_kwDOQh385c43Fudw",
       "name": "checksums.txt",
       "label": "",
       "uploader": {
@@ -102,15 +102,14 @@
       "content_type": "text/plain; charset=utf-8",
       "state": "uploaded",
       "size": 100,
-      "digest": "sha256:8faadf5410db52f1a8794facb0237ea7945e94a02abb421720e1b7be2490a934",
-      "download_count": 2,
-      "created_at": "2026-12-21T17:43:28Z",
-      "updated_at": "2026-12-21T17:43:29Z",
-      "browser_download_url": "https://github.com/steipete/brabble/releases/download/v0.1.7/checksums.txt"
+      "digest": "sha256:84d0bf3070a02fa04b33d6730e4ba3a01a084e683831ea54ad8bef38caf2c8e5",
+      "download_count": 3,
+      "created_at": "2026-12-22T22:19:32Z",
+      "updated_at": "2026-12-22T22:19:32Z",
+      "browser_download_url": "https://github.com/steipete/brabble/releases/download/v0.1.8/checksums.txt"
     }
   ],
-  "tarball_url": "https://api.github.com/repos/steipete/brabble/tarball/v0.1.7",
-  "zipball_url": "https://api.github.com/repos/steipete/brabble/zipball/v0.1.7",
-  "body": "\n**Highlights:** Brabble now uses the system microphone on first launch, keeps queued speech with the right hook, decodes 32-bit float WAV files correctly, and includes the Go 1.27.5 security fixes.\n\n### Fixed\n- Follow the system input device by default while preserving explicit microphone indices, including zero.\n- Keep each queued utterance bound to its selected hook instead of a later selection. Thanks @SebTardif.\n- Decode 32-bit IEEE float WAV samples before downmixing and resampling. Thanks @SebTardif.\n- Apply environment overrides on first launch and keep them out of microphone and model configuration edits.\n- Wait for the new daemon’s PID before reporting startup success when an old PID file remains.\n- Measure silence from daemon start until the first transcript, instead of from 1970. Thanks @SebTardif.\n\n### Changed\n- Update the matching whisper.cpp runtime and Go bindings and remove an unused shell parsing dependency.\n- Update PortAudio bindings to keep callback handles out of Go pointer conversion and use Go 1.27.5 for builds while retaining the Go 1.27.0 minimum.\n\n\n",
-  "mentions_count": 1
+  "tarball_url": "https://api.github.com/repos/steipete/brabble/tarball/v0.1.8",
+  "zipball_url": "https://api.github.com/repos/steipete/brabble/zipball/v0.1.8",
+  "body": "\n**Highlights:** Blank inputs can no longer overwrite saved microphone or model settings. `--no-wake=false` now keeps wake detection enabled as configured.\n\n### Fixed\n- Reject blank config paths, microphone and model selections, WAV paths, metrics addresses and service environment entries before changing files.\n- Show command-specific help, respect `--no-wake=false` on start and serve, and return all 50 lines from newline-terminated logs.\n\n### Changed\n- Use GoReleaser 2.20.7 for release archives and snapshots.\n\n\n"
 }
