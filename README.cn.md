@@ -14,11 +14,11 @@ x install brabble
 
 ## 代码洞察
 
-合计: **3,809** 行代码（覆盖前 5 种语言、共 **49** 个文件）。
+合计: **3,943** 行代码（覆盖前 5 种语言、共 **50** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 3,759 | 86 | 382 | 45 |
+| Go | 3,893 | 86 | 389 | 46 |
 | Makefile | 22 | 1 | 6 | 1 |
 | Json | 15 | 0 | 0 | 1 |
 | Sh | 7 | 1 | 1 | 1 |
@@ -32,8 +32,8 @@ x install brabble
 
 ## 发布
 
-- **最新版本**: `v0.1.7` (2026-12-21)
-- **最近提交**: 2026-12-21
+- **最新版本**: `v0.1.8` (2026-12-22)
+- **最近提交**: 2026-12-22
 - **Release 含资产**: 2 个
 
 ## 流行度
@@ -42,25 +42,25 @@ x install brabble
 
 ## 累计统计
 
-- **发布数**: 8 · **已合并 PR**: 25 · **开放 PR**: 0 · **已关闭 issue**: 0 · **开放 issue**: 0 · **提交数**: 136
+- **发布数**: 9 · **已合并 PR**: 28 · **开放 PR**: 0 · **已关闭 issue**: 0 · **开放 issue**: 0 · **提交数**: 139
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 1 | 4 | 0 | 0 | 0 | 4 |
-| last60d | 2026-10-23 | 3 | 9 | 0 | 0 | 0 | 8 |
-| 90d | 2026-09-23 | 4 | 12 | 0 | 0 | 0 | 12 |
-| last180d | 2026-06-25 | 6 | 24 | 0 | 0 | 0 | 29 |
-| 360d | 2025-12-27 | 7 | 25 | 0 | 0 | 0 | 40 |
-| last720d | 2025-01-01 | 8 | 25 | 0 | 0 | 0 | 136 |
+| 30d | 2026-11-23 | 2 | 7 | 0 | 0 | 0 | 7 |
+| last60d | 2026-10-24 | 4 | 11 | 0 | 0 | 0 | 11 |
+| 90d | 2026-09-24 | 5 | 15 | 0 | 0 | 0 | 15 |
+| last180d | 2026-06-26 | 7 | 27 | 0 | 0 | 0 | 32 |
+| 360d | 2025-12-28 | 8 | 28 | 0 | 0 | 0 | 43 |
+| last720d | 2025-01-02 | 9 | 28 | 0 | 0 | 0 | 139 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [brabble_0.1.7_darwin_arm64.tar.gz](https://github.com/steipete/brabble/releases/download/v0.1.7/brabble_0.1.7_darwin_arm64.tar.gz) | 6.1 MiB | `native/darwin/arm64` |
-| [checksums.txt](https://github.com/steipete/brabble/releases/download/v0.1.7/checksums.txt) | 100 B | `other` |
+| [brabble_0.1.8_darwin_arm64.tar.gz](https://github.com/steipete/brabble/releases/download/v0.1.8/brabble_0.1.8_darwin_arm64.tar.gz) | 6.1 MiB | `native/darwin/arm64` |
+| [checksums.txt](https://github.com/steipete/brabble/releases/download/v0.1.8/checksums.txt) | 100 B | `other` |
 
 ## 改进这些数据
 
@@ -71,4 +71,4 @@ brabble 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261222.yml` · 2026-12-22T07:58:25Z._
+_数据快照: `data/card/261223.yml` · 2026-12-23T07:08:02Z._
